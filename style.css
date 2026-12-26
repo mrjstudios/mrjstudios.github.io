@@ -1,0 +1,47 @@
+/* MRJ Studios website. One stylesheet for every page. body class = which world: (none) studio, whatifi, tapcolor, boostify */
+@font-face{font-family:"DM Serif Display";src:url(fonts/dmserif.woff2);font-display:swap}
+@font-face{font-family:Nunito;src:url(fonts/nunito.woff2);font-weight:200 1000;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter.woff2);font-weight:100 900;font-display:swap}
+@font-face{font-family:Baloo;src:url(fonts/baloo.woff2);font-weight:400 800;font-display:swap}
+:root{color-scheme:dark;--bg:#0d1626;--panel:#16243a;--ink:#f6ecd6;--soft:#c9bfae;--link:#f2b45a;--line:#f2b45a40;--btn:#f2b45a;--btnink:#141a26;--head:"DM Serif Display",Georgia,serif;--body:Nunito,Arial,sans-serif;--hw:400}
+.whatifi{--bg:#10121f;--panel:#1c1a2b;--line:#ff9a5c40;--link:#ffb066;--btn:#e8503f;--btnink:#fff}
+.boostify{--bg:#0b0f1a;--panel:#121a2c;--ink:#e6edf7;--soft:#a3b1c9;--link:#22d3ee;--line:#22d3ee38;--btn:#22d3ee;--btnink:#06202a;--head:Inter,Arial,sans-serif;--body:Inter,Arial,sans-serif;--hw:750}
+.tapcolor{color-scheme:light;--bg:#ffc531;--panel:#fff;--ink:#17231d;--soft:#33433b;--link:#0a5f3a;--line:#17231d;--btn:#ff5138;--btnink:#fff;--head:Baloo,"Trebuchet MS",sans-serif;--body:Baloo,"Trebuchet MS",sans-serif;--hw:800}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--body);overflow-x:clip}
+img{max-width:100%;height:auto;display:block}a{color:var(--link)}a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:var(--head);font-weight:var(--hw);line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0}.w{max-width:1120px;margin-inline:auto;padding-inline:20px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px 24px;flex-wrap:wrap;padding-block:18px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;font:var(--hw) 25px/1 var(--head)}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px}nav a{font-weight:750;text-decoration:none;padding:9px 0}nav a:hover,nav [aria-current]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:10px 26px;border-radius:26px;background:var(--btn);color:var(--btnink);font-weight:850;text-decoration:none}
+.btn.line{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--link)}.soon{display:inline-flex;align-items:center;min-height:46px;padding:8px 20px;border-radius:14px;box-shadow:inset 0 0 0 2px currentColor;font-weight:800}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+footer{margin-top:72px;padding-block:26px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}footer .w{display:flex;flex-wrap:wrap;gap:6px 20px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* home */
+.hello{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:40px;align-items:center;padding-block:clamp(28px,6vw,76px)}
+.hello h1{font-size:clamp(42px,7.2vw,82px)}.hello p{font-size:20px;color:var(--soft);margin:18px 0 28px;max-width:32em}.hello .crest{width:min(330px,80%);margin-inline:auto;filter:drop-shadow(0 24px 40px #0009)}
+.group{font-size:clamp(30px,4vw,44px);padding-block:18px 20px}
+.world{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center;border-radius:32px;overflow:hidden;min-height:420px;margin-bottom:28px;padding:clamp(24px,4.5vw,56px);background:var(--bg);color:var(--ink);font-family:var(--body)}
+.world h3{font-size:clamp(34px,4.6vw,54px)}.world p{margin:14px 0 22px;font-size:18px;max-width:30em}.world .more{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:16px}.world .more a{font-weight:750;padding:6px 0}
+.world.whatifi{background:linear-gradient(90deg,#0d1322 44%,#0d132244 80%),url(img/whatifi-icon.png) 100% 45%/64% auto no-repeat}
+.world.boostify{background:radial-gradient(circle at 78% 50%,#12404f,#0b0f1a 62%)}
+.pair{display:flex;justify-content:center;gap:16px}.pair img{width:min(46%,210px);border-radius:20px;box-shadow:0 18px 40px #0008}.pair img:last-child{margin-top:34px}
+.cast{position:relative;align-self:end;display:flex;align-items:flex-end;justify-content:center;gap:4%;margin-bottom:calc(-1*clamp(24px,4.5vw,56px));padding-bottom:26px}.cast img{width:44%;position:relative}.cast::before{content:"";position:absolute;inset:auto -70% 0 -200%;height:64px;background:#1f9a5b;border-top:4px solid #17231d}
+.pop{color:#fff;-webkit-text-stroke:.17em #17231d;paint-order:stroke fill;line-height:1.05!important}
+/* project pages */
+.lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding-block:clamp(26px,5vw,64px)}
+.lead h1{font-size:clamp(44px,7vw,80px)}.lead .sub{font-size:20px;color:var(--soft);margin:16px 0 26px;max-width:32em}
+.lead.art{background:linear-gradient(90deg,#10121f 42%,#10121f00 72%),linear-gradient(0deg,#10121f,#10121f00 30%),url(img/whatifi-icon.png) 100% 42%/62% auto no-repeat}.lead.art{display:block}.lead.art .w{min-height:min(520px,70vh);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}.lead.art .w{width:100%}
+.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.shots img{border-radius:20px;width:100%}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 36px;padding-block:44px}.facts>div{padding-block:20px;border-top:2px solid var(--line)}.facts h2{font-size:25px;margin-bottom:8px}.facts p{color:var(--soft)}
+.note{background:var(--panel);border-radius:22px;padding:22px 26px;margin-top:12px}.tapcolor .note,.tapcolor details{border:3px solid var(--line)}
+.dial{width:min(400px,100%);margin-inline:auto;text-align:center}.dial svg{width:100%;display:block}.dial input{width:80%;height:44px;accent-color:#22d3ee}.dial small{color:var(--soft);display:block;font-size:15px}
+.green{background:#1f9a5b;border-block:5px solid #17231d;padding-block:36px}.tapcolor .cast::before{display:none}.lead .cast{margin-bottom:0;padding:0}
+/* text pages */
+.text{max-width:780px}.text h1{font-size:clamp(38px,6vw,60px);padding-block:26px 18px}.text h2{font-size:26px;margin:38px 0 10px}.text p,.text ul{margin:0 0 14px}.text li{margin-bottom:6px}.text>p a,.text li a{overflow-wrap:anywhere}
+details{background:var(--panel);border-radius:18px;padding:4px 20px;margin-bottom:12px}summary{cursor:pointer;font-weight:800;padding-block:14px}details p{padding-bottom:10px}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-block:26px}.pick a{display:block;background:var(--panel);border-radius:24px;padding:22px;text-decoration:none;color:var(--ink);font-weight:800;font-size:19px;line-height:1.3}.pick a:hover{box-shadow:inset 0 0 0 2px var(--link)}.pick img{width:84px;height:84px;border-radius:20px;margin-bottom:16px}.pick span{display:block;color:var(--link);font-size:16px;margin-top:4px}
+@media(max-width:800px){.hello,.world,.lead{grid-template-columns:minmax(0,1fr)}.hello .crest{width:190px;order:-1;margin-inline:0}.facts,.pick{grid-template-columns:minmax(0,1fr)}.shots{grid-template-columns:repeat(2,minmax(0,1fr))}.pick a{display:grid;grid-template-columns:72px 1fr;column-gap:18px;align-items:center}.pick img{width:72px;height:72px;margin:0;grid-row:span 2}.world.whatifi{background:linear-gradient(#0d1322e6,#0d1322b3),url(img/whatifi-icon.png) 50%/cover}.lead.art{background:linear-gradient(#10121fcc,#10121f99 60%,#10121f),url(img/whatifi-icon.png) 50%/cover}nav{gap:0 18px}}
